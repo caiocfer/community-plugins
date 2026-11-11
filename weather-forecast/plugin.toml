@@ -1,0 +1,69 @@
+id = "caiocfer/weather-forecast"
+name = "Weather Forecast"
+version = "1.0.0"
+plugin_api = 26
+author = "caiocfer"
+license = "MIT"
+tags = ["weather", "desktop"]
+icon = "cloud"
+description = "Weather desktop card: current conditions and the next three-hour steps in a Material strip."
+
+# Desktop widget entry: Material You weather card. Forecast data comes from
+# Open-Meteo through noctalia.http, so there are no external dependencies.
+# The card adapts to the widget box on its own: it draws at its natural design
+# size until boxed, then scales with the box; the strip is a fixed five items
+# ("Now" plus the next four three-hour steps) that stretch with the width, and
+# height the content doesn't need is spread between the sections.
+[[desktop_widget]]
+id = "weather"
+entry = "weather.luau"
+
+# City override, geocoded with the same endpoint the shell uses. Empty follows
+# the shell location settings (auto-locate, address, or manual coordinates).
+[[desktop_widget.setting]]
+key = "location"
+type = "string"
+default = ""
+label_key = "settings.location.label"
+description_key = "settings.location.description"
+
+# auto follows the shell weather units; metric/imperial force them.
+[[desktop_widget.setting]]
+key = "units"
+type = "select"
+default = "auto"
+options = [
+  { value = "auto", label_key = "settings.units.option.auto" },
+  { value = "metric", label_key = "settings.units.option.metric" },
+  { value = "imperial", label_key = "settings.units.option.imperial" },
+]
+label_key = "settings.units.label"
+description_key = "settings.units.description"
+
+# Refetch cadence for the forecast; the widget still re-renders every minute.
+[[desktop_widget.setting]]
+key = "refresh_minutes"
+type = "int"
+default = 30
+min = 10
+max = 360
+label_key = "settings.refresh_minutes.label"
+description_key = "settings.refresh_minutes.description"
+
+# Inset outline around the card, in the same color as the "Now" chip.
+[[desktop_widget.setting]]
+key = "border"
+type = "bool"
+default = false
+label_key = "settings.border.label"
+description_key = "settings.border.description"
+
+# Border stroke width in design pixels; it scales with the card.
+[[desktop_widget.setting]]
+key = "border_width"
+type = "int"
+default = 2
+min = 1
+max = 8
+label_key = "settings.border_width.label"
+description_key = "settings.border_width.description"

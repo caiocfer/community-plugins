@@ -31,3 +31,17 @@ description = "Time-synced lyrics panel linked to the media widget."
 deprecated = false
 plugin_api = 3
 tags = ["music", "bar", "panel", "desktop", "service"]
+
+[[plugin]]
+id = "caiocfer/weather-forecast"
+name = "Weather Forecast"
+version = "1.0.0"
+updated_at = 1794353921
+added_at = 1794353921
+author = "caiocfer"
+license = "MIT"
+icon = "cloud"
+description = "Weather desktop card: current conditions and the next three-hour steps in a Material strip."
+deprecated = false
+plugin_api = 26
+tags = ["weather", "desktop"]
