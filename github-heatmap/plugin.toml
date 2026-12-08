@@ -1,0 +1,50 @@
+id = "caiocfer/github-heatmap"
+name = "GitHub Heatmap"
+version = "1.0.0"
+plugin_api = 26
+author = "caiocfer"
+license = "MIT"
+tags = ["github", "desktop"]
+icon = "code"
+description = "GitHub contribution heatmap: show your activity in a colorful calendar grid."
+
+# Desktop widget entry: GitHub contribution heatmap.
+[[desktop_widget]]
+id = "heatmap"
+entry = "heatmap.luau"
+
+# Username to fetch contributions for; empty follows the shell's GH_TOKEN or uses gh config.
+[[desktop_widget.setting]]
+key = "username"
+type = "string"
+default = ""
+label_key = "settings.username.label"
+description_key = "settings.username.description"
+
+# Refresh interval in seconds (60-86400). Cached to disk for instant reloads.
+[[desktop_widget.setting]]
+key = "refresh_seconds"
+type = "int"
+default = 300
+min = 60
+max = 86400
+label_key = "settings.refresh_seconds.label"
+description_key = "settings.refresh_seconds.description"
+
+# Opacity of the heatmap cells (0.0-1.0); scales with widget size.
+[[desktop_widget.setting]]
+key = "cell_opacity"
+type = "float"
+default = 0.75
+min = 0.0
+max = 1.0
+label_key = "settings.cell_opacity.label"
+description_key = "settings.cell_opacity.description"
+
+# Show username in the top-left corner of the card.
+[[desktop_widget.setting]]
+key = "show_username"
+type = "bool"
+default = true
+label_key = "settings.show_username.label"
+description_key = "settings.show_username.description"

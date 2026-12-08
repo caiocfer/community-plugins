@@ -1,0 +1,20 @@
+{
+  "name": "GitHub Heatmap",
+  "description": "GitHub contribution heatmap: show your activity in a colorful calendar grid.",
+  "label.contributions": "{count} contributions",
+  "legend.less": "Less",
+  "legend.more": "More",
+  "state.loading": "Loading contributions…",
+  "state.gh_missing": "GitHub CLI (gh) not found",
+  "state.auth_failed": "Run `gh auth login` first",
+  "state.fetch_failed": "Could not load contributions",
+  "state.parse_error": "Unexpected response from GitHub",
+  "settings.username.label": "Username",
+  "settings.username.description": "GitHub username to fetch contributions for. Empty uses the account authenticated with gh.",
+  "settings.refresh_seconds.label": "Refresh interval",
+  "settings.refresh_seconds.description": "Seconds between refreshes (60-86400). Cached to disk for instant reloads.",
+  "settings.cell_opacity.label": "Cell opacity",
+  "settings.cell_opacity.description": "Opacity of heatmap cells (0.0-1.0); scales with widget size.",
+  "settings.show_username.label": "Show username",
+  "settings.show_username.description": "Display the account name in the header of the card."
+}

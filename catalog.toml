@@ -33,6 +33,20 @@ plugin_api = 3
 tags = ["music", "bar", "panel", "desktop", "service"]
 
 [[plugin]]
+id = "caiocfer/github-heatmap"
+name = "GitHub Heatmap"
+version = "1.0.0"
+updated_at = 1734153600
+added_at = 1734153600
+author = "caiocfer"
+license = "MIT"
+icon = "code"
+description = "GitHub contribution heatmap: show your activity in a colorful calendar grid."
+deprecated = false
+plugin_api = 26
+tags = ["github", "desktop"]
+
+[[plugin]]
 id = "caiocfer/weather-forecast"
 name = "Weather Forecast"
 version = "1.0.0"
